@@ -14,7 +14,7 @@ Dette systemet gjør det enkelt for mange folk å arbeide med det samme prosjekt
 * I listen til venstre, trykk på **Commit**. På den høyre delen av vinduet skal det nå stå et **brukernavn**-felt
 * I brukernavn-feltet, skriv navnet ditt etterfulgt av mailen din slik:
 
-  Sigurd Holsen <sighol@gmail.com>
+    Sigurd Holsen <sighol@gmail.com>
 
 Bruk samme epost som dere har registrert på proj.hybrida.no. Hvis du er ny høsten 2012 er dette studmailadressen
 
@@ -31,8 +31,8 @@ Oversikt kan sees på linken under:
 * kjør kommandoen: ** nano ~/.hgrc**
 * Skriv inn følgende tekst
 
-  [ui]
-  username = Sigurd Holsen <sigurhol@stud.ntnu.no>
+    [ui]
+    username = Sigurd Holsen <sigurhol@stud.ntnu.no>
 
 Bruk samme epost som dere har registrert på proj.hybrida.no. Hvis du er ny høsten 2012 er dette studmailadressen
 

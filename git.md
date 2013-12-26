@@ -39,14 +39,14 @@ Brukernavn og epost
 
 Skriv inn
 
-    git config --global user.name "<Ditt Ekte Navn>"
-    git config --global user.email "<brukernavn@stud.ntnu.no>"
+      git config --global user.name "<Ditt Ekte Navn>"
+      git config --global user.email "<brukernavn@stud.ntnu.no>"
 
 
 Farger i terminalen
 -------------------
 
-    git config --global color.ui true
+      git config --global color.ui true
 
 
 Pager
@@ -57,7 +57,7 @@ av skrolleprogrammet skriver du **q** i terminalen.
 
 Hvis du bruker Windows må du bytte ut **less -FSRX** med **more**
 
-    git config --global core.pager "less -FSRX"
+      git config --global core.pager "less -FSRX"
 
 
 
@@ -68,7 +68,7 @@ Dette er verktøyet som man bruker når man merger endringer. La oss si at både
 Kari og Ola har endret samme fil. Da er man nødt til å flette sammen de to
 endringene. Det er dette som kalles merging.
 
-    git config --global merge.tool kdiff3
+      git config --global merge.tool kdiff3
 
 I bruk
 ======

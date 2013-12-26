@@ -33,5 +33,5 @@ Alle som ikke møter opp, og heller ikke har flyttet seg til ikke tilstede før 
 ### Romtildeling
 Du har fått tildelt:
 Rom: R60
-   Dato: tirsdag (week(s): 41-45)
-   Tid: 17:15-21:00
+     Dato: tirsdag (week(s): 41-45)
+     Tid: 17:15-21:00

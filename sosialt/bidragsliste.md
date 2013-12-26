@@ -2,24 +2,24 @@
 ## Kakeliste
 
 
-  42: Herman
-  43: Kevin
-  44: Erling
-  45: Marius R
-  46: Ivar
-  47: Sigurd
-  48: Sindre
+    42: Herman
+    43: Kevin
+    44: Erling
+    45: Marius R
+    46: Ivar
+    47: Sigurd
+    48: Sindre
 
-  Wohoo, nyttår!
+    Wohoo, nyttår!
 
-   4: Andrea Marie
-   5: Marius E
-   6: Oda
-   7: Kristian
-   8: Teodor
-   9: Sigurd
-  10: Thormod
-  11: Bjørnar
+     4: Andrea Marie
+     5: Marius E
+     6: Oda
+     7: Kristian
+     8: Teodor
+     9: Sigurd
+    10: Thormod
+    11: Bjørnar
 
 
 

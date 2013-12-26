@@ -45,9 +45,9 @@ skal prefikses med 'g-'. For eksempel:
 *-  g-barTitle: Brukes for overskrifter i høyremenyen. Eksempel:
 
 
-  .g-barTitle {
-      ...
-  }
+    .g-barTitle {
+        ...
+    }
 
 
 * Hvert  [[ action | kontroller ]] -view må ha en rot-kontainer som omslutter hele innholdet. Rot-kontaineren må ha et klassenavn som samkjører med view-stien.
@@ -56,23 +56,23 @@ Eg. Newskontrolleren har flere undersider: news/view og news/edit. For å kunne 
 view.php
 
 
-  <div class="newsView">
+    <div class="newsView">
 
-  <h1><?=$news->title?></h1>
-  <div class="author"><?=$news->author->fullName ?></div>
+    <h1><?=$news->title?></h1>
+    <div class="author"><?=$news->author->fullName ?></div>
 
-  <?=$news->content ?>
-  ...
+    <?=$news->content ?>
+    ...
 
-  </div>
+    </div>
 
 edit.php
 
 
-  <div class="editView">
-  <h1>Rediger: <?=$news->title ?>
-  ...
-  </div>
+    <div class="editView">
+    <h1>Rediger: <?=$news->title ?>
+    ...
+    </div>
 
 La oss si at begge disse sidene ønsker å ha forskjellig overskrifts-farge (Dette skal de ikke ha! men for eksempelets skyld), hvordan kan man da gjøre det?
 Jo, fordi begge har en rotkontainer så kan vi bruke CSS-seleksjon til å skille dem!
@@ -80,18 +80,18 @@ Jo, fordi begge har en rotkontainer så kan vi bruke CSS-seleksjon til å skille
 news.css
 
 
-  .newsView h1 {
-      color: blue;
-  }
+    .newsView h1 {
+        color: blue;
+    }
 
-  .newsView .author {
-      ...
-  }
-  ...
-  .newsEdit h1 {
-      color:red;
-  }
-  ...
+    .newsView .author {
+        ...
+    }
+    ...
+    .newsEdit h1 {
+        color:red;
+    }
+    ...
 
 Altså: ** Skriv rotkontaineren først foran ALLE CSS-regler!! **
 

@@ -50,6 +50,7 @@ def convert_to_md():
 	lp = LineParser()
 	md_links(lp)
 	md_headers(lp)
+	md_code(lp)
 	lp.run()
 
 def md_headers(lp):
@@ -70,6 +71,12 @@ def md_links(lp):
 		return "".join(prog.sub(r"\1 [[ \3 | \2 ]] \4", line)).rstrip() + "\n"
 	lp.add_fun(fun)
 
+def md_code(lp):
+	def fun(line):
+		if line.startswith("  "):
+			return "  " + line
+		return line
+	lp.add_fun(fun)
 
 def rename(slug):
 	a = slug.split("/")[:-1]

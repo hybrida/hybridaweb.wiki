@@ -11,8 +11,8 @@ Det er veldig viktig å ha gode variabelnavn. Gode variabelnavn skal være beskr
 
 F.eks
 
-    $s = 1000; // Sier ikke så mye
-    $speedInMetersPerSecond = 1000; // Dette sier oss mye mer.
+      $s = 1000; // Sier ikke så mye
+      $speedInMetersPerSecond = 1000; // Dette sier oss mye mer.
 
 
 # Kommentarer
@@ -33,23 +33,23 @@ Kode, som all annen tekst, leses fra topp til bunn. Da er det også naturlig at 
 
 F.eks
 
-    public function play()  {
-        $this->init();
-        $movie = $this->getCurrentVideo();
-        $this->runCommand("vlc" . $movie);
-    }
+      public function play()  {
+          $this->init();
+          $movie = $this->getCurrentVideo();
+          $this->runCommand("vlc" . $movie);
+      }
 
-    private function init() {
-        // bla bla
-    }
+      private function init() {
+          // bla bla
+      }
 
-    public function getCurrentVideo() {
-        return $this->currentVideo;
-    }
+      public function getCurrentVideo() {
+          return $this->currentVideo;
+      }
 
-    private function runCommand($command) {
-        // Do magic
-    }
+      private function runCommand($command) {
+          // Do magic
+      }
 
 # Blanke linjer
 Det skal være ''en'' blank linje, og bare ''en'', før følgende elementer:
@@ -61,49 +61,49 @@ Hvis det medfører økt lesbarhet kan man også skille variabelgrupper med en bl
 
 Eks:
 
-    class MyClass {
+      class MyClass {
 
-        public $var1;
-        public $var2;
-        private $var3;
+          public $var1;
+          public $var2;
+          private $var3;
 
-        public function __construct() {
-            $this->doThis();
-            $this->doThat();
-            $this->doThen();
-        }
+          public function __construct() {
+              $this->doThis();
+              $this->doThat();
+              $this->doThen();
+          }
 
-        private function doThis() {
-            foreach ($ar as $key => $val) {
-                $this->doSomething();
-            }
-        }
+          private function doThis() {
+              foreach ($ar as $key => $val) {
+                  $this->doSomething();
+              }
+          }
 
-        public function blaBla($var1, $var2 = null) {
-            $this->var1 = $var1;
-            if ($var2 != null) {
-                $this->var2 = $var2;
-            }
-        }
+          public function blaBla($var1, $var2 = null) {
+              $this->var1 = $var1;
+              if ($var2 != null) {
+                  $this->var2 = $var2;
+              }
+          }
 
-    }
+      }
 
 # Brackets
 Bracets skal alltid være på slutten av linjen:
 
 **Korrekt**
 
-    if (true) {
-        // some code
-    }
+      if (true) {
+          // some code
+      }
 
 **Feil**
 
-    counterexample
-    if (true)
-    {
-        //some code
-    }
+      counterexample
+      if (true)
+      {
+          //some code
+      }
 
 
 #Avslutting av php-tags

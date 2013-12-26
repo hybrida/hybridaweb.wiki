@@ -17,7 +17,7 @@
 
 Med andre ord:
 
-  short_open_tag = On
+    short_open_tag = On
 
 ### openssl
 let deg frem til en linje som ligner på

@@ -12,6 +12,6 @@ Endre disse to filene. Når dere pusher en commit med databaseendringer til serv
 
 For å oppdatere egen database, gå inn på [http://hyb.local/dev/update] eller skriv inn
 
-  yiic update
+    yiic update
 
 i terminalen

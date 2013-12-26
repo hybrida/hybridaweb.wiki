@@ -23,10 +23,10 @@ Dette må til for å kunne koble deg til serveren vår. Grunnen til at alle må 
 * Åpne terminalen igjen.
 * Skriv inn
 
-  gedit ~/.hgrc
+    gedit ~/.hgrc
 
 På andre linje står det noe om fornavn, etternavn og brukernavn. Erstatt dette med riktige verdier og fjern **#**-en som står fremst. **Eksempel:**
 
-  username = Ola Nordmann <nordmann@stud.ntnu.no>
+    username = Ola Nordmann <nordmann@stud.ntnu.no>
 
 Lagre og lukk

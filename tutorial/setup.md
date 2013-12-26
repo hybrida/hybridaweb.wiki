@@ -38,13 +38,13 @@ Hvis du bruker unix må du i tillegg gi apache-brukeren skrive-rettigheter i map
 
 F.eks
 
-  lang=bash
-  chmod 777 assets/ protected/runtime
+    lang=bash
+    chmod 777 assets/ protected/runtime
 
 
 # Sette opp databasen
 * Gå inn på [[http://localhost/phpmyadmin]] ELLER klikk på WAMP-notifkasjonsikonet og velg localhost og deretter phpmyadmin
-  * Dersom du bruker Windows 8 og får "403: Access denied", prøv [[http://127.0.0.1/phpmyadmin]]
+    * Dersom du bruker Windows 8 og får "403: Access denied", prøv [[http://127.0.0.1/phpmyadmin]]
 * Logg inn med brukernavn: root og blankt passord
 * Trykk på ''importer'' (evt. mer > importer)
 * Velg filen ''structure.sql'' som ligger i ''db'' i www-mappen og trykk kjør.
