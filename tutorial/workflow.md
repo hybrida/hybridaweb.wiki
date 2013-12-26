@@ -1,7 +1,7 @@
 
 Det er ønskelig å følge en //agile// arbeidsflyt. Det vil si at vi hele tiden utvikler nye og fullstendige //features// samtidig som at alt skal testes med enhetstester (unit testing).
 
-= Features =
+# Features 
 
 For at vi skal komme oss fremover har vi en task-basert arbeidsflyt.
 Dette vil si at vi først bestemmer //hva// som skal gjøres.
@@ -14,7 +14,7 @@ Det er meningen at man gjør all testing lokalt før man commiter og pusher til 
 Det er helt greit å pushe ting til repositoriet som ikke fungerer, men dette må da fikses ved en senere anledning.
 
 
-= Testdreven utvikling=
+# Testdreven utvikling
 
 //Testdreven utvikling er dessverre håpløst med php på windows, så bruker du windows kan du gi opp.//
 
@@ -24,7 +24,7 @@ Hvis man også endrer programkoden i etterkant (noe som er vanlig) kan man kjør
 Testene vil også bli en slags dokumentasjon på hva koden skal gjøre.
 
 
-== Hvordan ==
+#= Hvordan 
 
 * Bestem designet til det som skal utvikles.
 * Skriv en test og pass på at den feiler.
@@ -35,7 +35,7 @@ Generelt ved å bruke MVC- (Model, View, Controller) struktur lønner det seg å
 Det vil si mest mulig av logikken i modellene.
 Dette lønners seg blant annet fordi det er ofte lettere å lage tester for modellene enn kontrollerne.
 
-== Teste Databasekall ==
+#= Teste Databasekall 
 
 Det jeg pleier å gjøre (kan hende det er galt) er å skrive en kort kode for å lage legge inn i databasen, for deretter å kjøre annen kode for å sjekke om det har blitt lagt inn.
 Dette gjør at det ikke går ann å teste skriving og lesing til databasen hver for seg, men har ikke funnet en annen måte.

@@ -2,15 +2,15 @@ Mercurial er et versjons-håndterings-verktøy som webkom bruker får å holde s
 Dette systemet gjør det enkelt for mange folk å arbeide med det samme prosjektet uten at det oppstår konflikter
 
 
-= Installasjon =
+# Installasjon 
 
-== TortoiseHg [ Windows | Linux ] ==
+#= TortoiseHg [ Windows | Linux ] 
 
 [[ http://tortoisehg.bitbucket.org/ | Last ned herfra ]]
 
 [[ http://tortoisehg.bitbucket.org/manual/1.1/quick.html | Manual / Tutorial ]]
 
-=== Legg inn brukernavn
+#== Legg inn brukernavn
 
 * Start **TortoiseHG**
 * Trykk på **File** -> **Settings** for å åpne instillingsvinduet
@@ -23,14 +23,14 @@ Bruk samme epost som dere har registrert på proj.hybrida.no. Hvis du er ny høs
 
 * Trykk på OK
 
-== SourceTree [ Mac ] ==
+#= SourceTree [ Mac ] 
 
 [[ http://www.sourcetreeapp.com/ | Last ned herfra]]
 
 Oversikt kan sees på linken under:
 [[http://www.youtube.com/watch?v=lDUOvLE8T4o]]
 
-=== Legg inn brukernavn
+#== Legg inn brukernavn
 
 * Åpne terminalen
 * kjør kommandoen: ** nano ~/.hgrc**
@@ -43,7 +43,7 @@ Bruk samme epost som dere har registrert på proj.hybrida.no. Hvis du er ny høs
 
 * Trykk på **CTRL-x** -> Skriv inn **y** og trykk **Enter** -> Trykk **Enter**
 
-== Innstaller mercurial i kommandoprompten/terminalen
+#= Innstaller mercurial i kommandoprompten/terminalen
 
 Det er anbefalt å ha installert SourcTree eller TortoiseHG fra før av.
 
@@ -52,20 +52,20 @@ På mac, åpne terminalen
 
 Skriv inn **hg help** og trykk på **Enter**
 
-Hvis du får opp hjelpetekst for mercurial, så er alt fint, hvis du ikke får opp noe hjelpetekst, Gå inn på [[ http://mercurial.selenic.com/ ]] og installer mercurial. 
+Hvis du får opp hjelpetekst for mercurial, så er alt fint, hvis du ikke får opp noe hjelpetekst, Gå inn på [[ http://mercurial.selenic.com/ ]] og installer mercurial.
 Dette er egentlig kun for at du skal kunne bruke mercurial i terminalen, men dette er utrolig kjekt og anbefales av vevsjef!
 
-=Lær Mercurial=
+#Lær Mercurial
 
 Det er sterkt anbefalt å gå gjennom de første sidene i den første mercurial-tutorialen.
-Denne tutorialen går gjennom mercurial i sin reneste form med kommandoer og fungerer både på windows og på mac. 
+Denne tutorialen går gjennom mercurial i sin reneste form med kommandoer og fungerer både på windows og på mac.
 
 men det er enklest å følge med samtidig som man bruker et gui.
 
 * [[http://hginit.com/|God oppstart-tutorial]]
 * [[http://hgbook.red-bean.com/read/| Svært grundig gjennomgang]]
 
-= Kort oppsumering =
+# Kort oppsumering 
 
 * **Repo:** kildebrønn, repository
 * **Clone:** Hente et repo fra en destinasjon til din maskin

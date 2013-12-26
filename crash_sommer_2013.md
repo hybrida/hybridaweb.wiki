@@ -3,13 +3,13 @@ Sommeren 2013 krasjet den ene disken på appletini. Har derfor gjort litt for å
 Dette er det som må gjøres for å fjerne alt Sigurd-hack for å få det til:
 
 
-= /etc/apache2/sites-available
+# /etc/apache2/sites-available
 
 Slett default. bytt navn på default.before-sommer-c.... tilbake til default
 restart
 
 
-= database
+# database
 
 slett brukeren www-data-temp
 slett databasen hybrida

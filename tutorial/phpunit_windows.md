@@ -1,4 +1,4 @@
-= Legg til PHP i PATH
+# Legg til PHP i PATH
 
 Det første som må gjøres er å legge php til PATH-variablen. Dette er for å kunne bruke php-kommandoen i cmd.exe
 
@@ -18,7 +18,7 @@ Skriv inn **php --version**.
 Den skal nå stå litt info om php-installasjonen.
 Hvis du får beskjed om at kommandoen ikke finnes, snakk med @sighol.
 
-= Installerer PEAR
+# Installerer PEAR
 
 Finn ut hvor du har installert wamp (Standard er C:\wamp). Fra nå av vil jeg kalle denne filstien for $WAMP.
 
@@ -38,7 +38,7 @@ Deretter må du legge til pear-filstilen som ENVIRONMENT VARIABLE. Akkurat som d
 
 Test på samme måte som du gjorde siste, ved å åpne et nytt kommandovindu og skriv inn **pear**. Det skal nå komme opp en lang liste med subkommandoer. Dette er bra
 
-= Installer PHPUnit
+# Installer PHPUnit
 
 Åpne et nytt kommandovindu i administrator modus.
 Skriv inn disse kommandoene, en etter en og klikk **ENTER** etter hver av dem
@@ -52,7 +52,7 @@ Skriv inn disse kommandoene, en etter en og klikk **ENTER** etter hver av dem
 
 PHPUnit er nå installert =)
 
-= Legg PHPUnit til i Netbeans
+# Legg PHPUnit til i Netbeans
 
 * Lag et nytt prosjekt i netbeans (**PHP Application with existing sources**) og velg mappen **protected** som ligger i hybridaweb-mappa og klikk **Finish**
 * Høyreklikk på det nye prosjektet og velg **Properties**
@@ -68,7 +68,7 @@ PHPUnit er nå installert =)
 * Skriv inn lokalisasjonen til phpunit.bat. Hos meg ligger den i C:\wamp\bin\php\pear\phpunit.bat
 * Trykk **OK** for å lagre og gå ut.
 
-= Test din PHPUnit-installasjon
+# Test din PHPUnit-installasjon
 
 * Åpne følgende fil i netbeans fra det prosjektet du nettop lagde: components/GateKeeper.php
 * Bruk snarveien CTRL-F6
