@@ -1,27 +1,19 @@
 = Ny i webkom? [[ new | Trykk her!]]
 
-= Dokumentasjon =
-
-* [[doc/picture_handling | Bildehåndtering]]
-
 = Konvensjoner =
 
-* [[code | Kode]]
-* [[css | CSS]] 
-* [[naming| Navngivning]]
-* [[database | Database]]
+* [[code_conventions | Kode]]
+* [[css_conventions | CSS]]
+* [[naming_conventions| Navngivning]]
+* [[database_conventions | Database]]
 
 = Serverdrift =
 
-== Ninjatriks ==
-
-* [[server/ninja/restrict_phpMA_access | Begrense tilgang til phpMyAdmin fra en eller flere IP-er]]
+* [[phpmyadmin_restrict_access | Begrense tilgang til phpMyAdmin fra en eller flere IP-er]]
 
 == Dokumentasjon ==
 
-Jeg er ikke så god på dokumentasjonen. -Fredrik
-
-* [[server/doc/mail_setup | Samleside for alt som omhandler mail]]
+* [[mail | Samleside for alt som omhandler mail]]
 
 = Oppsett
 
@@ -32,7 +24,7 @@ Jeg er ikke så god på dokumentasjonen. -Fredrik
 
 == Linux
 * [[tutorial/setup-linux| Oppsett på Linux]]
-* [[apache | Apache på Linux]] 
+* [[apache | Apache på Linux]]
 
 = Tutorials =
 

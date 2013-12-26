@@ -1,22 +1,30 @@
-Den nesten komplette guiden til yii fins på [[http://www.yiiframework.com/doc/guide/]].
+Yii er rammeverket vi bruker i webkom. Dette gjør det mye enklere å lage store
+nettapplikasjoner. Man kan se på det som en grunnmur.
 
-En screencast for å komme igang finnes på [[http://www.yiiframework.com/screencasts/]]. Denne må alle backend-folk gå gjennom
+Hvis man ønsker å jobbe i **backend**, jobbe med funksjonaliteten, kreves det
+en del kunnskap om rammeverket Yii.
 
-Det skal også ligge en utskrift av Yii Cookbook på kontoret, om man ikke finner alt i guiden og man ønsker å gå dypere.
+Webkom kjører av og til kurs i bruk av rammeverket, men mesteparten er man nødt
+til å tilegne seg på egenhånd. Heldigvis er Yii veldig godt dokumentert.
 
-**Det alle backend-folk må sette seg inn i fra guiden er følgende:**
+Tutorials
+=========
 
-== Fundamentalt ==
+Er du helt ny anbefales det at man starter med screencasten. Dette er lurt selv
+om man har vært gjennom et webkom-kurs.
 
-* Model-View-Controller
-* Module
-* Controller
+Hvis man trenger å lære seg noe nytt om rammeverket, burde guiden være det
+første man ser på. Denne er ganske komplett, og etter å ha lest seg gjennom
+denne, burde man være istand til å gjøre det meste. Før du starter med
+backendutvikling burde du ha lest: **Model-View-Controller**, **Module**,
+**Controller**, **Active Record**, og **Working with forms**
 
-== Database ==
+I tilleg er det dokumentasjon på alle klasser, metoder og properties. Er det noe
+du lurer på om CActiveRecord, kan man bare søke på google etter
+**CActiveRecord**.
 
-* Active Record
-* Query Builder. Om du ønsker et kansje mer oversiktlig alternativ til SQL.
+Lenker
+------
 
-== Forms ==
-
-Hvis man skal bruke forms må man lese alle kapitler om forms, kanskje med unntak av de to siste.
+* [[http://www.yiiframework.com/doc/guide/]]
+* [[http://www.yiiframework.com/screencasts/]]
