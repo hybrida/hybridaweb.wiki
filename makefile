@@ -1,3 +1,3 @@
 all:
 	python2 add.py
-	git diff | head
+	git diff *.md | head

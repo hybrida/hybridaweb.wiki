@@ -1,40 +1,40 @@
-# Ny i webkom? [[ new | Trykk her!]]
+= Ny i webkom? [[ new | Trykk her!]]
 
-# Dokumentasjon
+= Dokumentasjon =
 
 * [[doc/picture_handling | Bildehåndtering]]
 
-# Konvensjoner
+= Konvensjoner =
 
 * [[code | Kode]]
-* [[css | CSS]]
+* [[css | CSS]] 
 * [[naming| Navngivning]]
 * [[database | Database]]
 
-# Serverdrift
+= Serverdrift =
 
-#= Ninjatriks
+== Ninjatriks ==
 
 * [[server/ninja/restrict_phpMA_access | Begrense tilgang til phpMyAdmin fra en eller flere IP-er]]
 
-#= Dokumentasjon
+== Dokumentasjon ==
 
 Jeg er ikke så god på dokumentasjonen. -Fredrik
 
 * [[server/doc/mail_setup | Samleside for alt som omhandler mail]]
 
-# Oppsett
+= Oppsett
 
-#= Windows
+== Windows
 
 * [[tutorial/setup | Sett opp prosjektet]]
 * [[tutorial/wamp| Sette opp lokal windows-server]]
 
-#= Linux
+== Linux
 * [[tutorial/setup-linux| Oppsett på Linux]]
-* [[apache | Apache på Linux]]
+* [[apache | Apache på Linux]] 
 
-# Tutorials
+= Tutorials =
 
 * [[tutorial/help | HJELP! Siden funker ikke!]]
 * [[tutorial/mercurial| Lær Mercurial]]
@@ -46,7 +46,7 @@ Jeg er ikke så god på dokumentasjonen. -Fredrik
 * [[http://jqueryair.com | jQueryAir]]
 * [[go_pro|Tips om du ønsker å bli dyktig]]
 
-# Møter
+= Møter =
 
 [[meeting|Alle møtereferater]]
 
@@ -58,6 +58,6 @@ Jeg er ikke så god på dokumentasjonen. -Fredrik
 * [[meetingplan/initial_meeting_autmn_2012 | møteplan første møte høst 2012]]
 * [[meeting/2012_10_16/ | 16. okt 2012]]
 
-# Sosalt
+= Sosalt =
 
 * [[sosialt/bidragsliste | Hvem har lagd kaker og spredt glede? Sjekk og oppdater her!]]

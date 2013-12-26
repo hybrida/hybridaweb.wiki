@@ -6,17 +6,17 @@ Det skal også ligge en utskrift av Yii Cookbook på kontoret, om man ikke finne
 
 **Det alle backend-folk må sette seg inn i fra guiden er følgende:**
 
-#= Fundamentalt
+== Fundamentalt ==
 
 * Model-View-Controller
 * Module
 * Controller
 
-#= Database
+== Database ==
 
 * Active Record
 * Query Builder. Om du ønsker et kansje mer oversiktlig alternativ til SQL.
 
-#= Forms
+== Forms ==
 
 Hvis man skal bruke forms må man lese alle kapitler om forms, kanskje med unntak av de to siste.

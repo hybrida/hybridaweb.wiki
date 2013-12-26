@@ -2,7 +2,7 @@ Under arbeid.
 
 Se for øvrig [[http://help.ubuntu.com/community/ApacheMySQLPHP | guiden på Wikien til Ubuntu]].
 
-# Lamp og phpmyadmin
+= Lamp og phpmyadmin
 - Installer lamp
 
   sudo apt-get install tasksel
@@ -22,9 +22,9 @@ Om du roter til passordet til mysql, er det enkleste å fjerne hele driten. Men 
 
 - Restart, og forhåpentligvis peker http://localhost/phpmyadmin til phpmyadmin!
 
-# Prosjektet
+= Prosjektet
 
-#= Autentisering
+== Autentisering
 
 - lag et nøkkelpar. Legg til passphrase om du vil. Jeg gidder ikke.
 
@@ -39,7 +39,7 @@ Om du roter til passordet til mysql, er det enkleste å fjerne hele driten. Men 
 
 - Send Sigurd eller Teodor en link til nevnte pastebin
 
-#= Klon repo
+== Klon repo
 
 - Gå til der du vil ha filene
 
@@ -57,10 +57,10 @@ Om du roter til passordet til mysql, er det enkleste å fjerne hele driten. Men 
   cd dev
   chmod 777 assets/ protected/runtime
 
-# Sette opp url og rot
+= Sette opp url og rot
 Se [[apache]]
 
-# Last mods
+= Last mods
 URL-er fungerer ikke ut av boksen. Til dette trenger apache å laste modifikasjonen **rewrite**. For å aktivere denne må man linke til den fra mods-enabled:
 
   cd /etc/apache2/mods-enabled

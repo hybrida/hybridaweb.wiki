@@ -1,4 +1,4 @@
-# PDO Exception
+= PDO Exception
 
 Dette betyr at databasen ikke er i sync med koden. Du må da oppdatere databasen.
 

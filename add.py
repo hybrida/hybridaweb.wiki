@@ -1,5 +1,6 @@
 import MySQLdb as mdb
 import os, os.path
+import re
 
 def work(rows):
 	for row in rows:
@@ -15,27 +16,28 @@ def work(rows):
 def convert_to_md():
 	pre = "find . -iname '*.md' | xargs sed -i "
 	commands = [
-		' *=* *$/', # end of
-		'^=/#',
-		'^==/##',
-		'^===/###',
-		'^====/####',
-		' \[\[(.*)\|(.*)\]\]/\[\[\2\|\1\]\]'
+		r' *=* *$/', # end of
+		r'^=/#',
+		r'^==/##',
+		r'^===/###',
+		r'^====/####',
+		r' \[\[(.*)\|(.*)\]\]/\[\[kk\|joda\]\]'
 	]
-	for cmd in commands:
-		c = pre + "'s/" + cmd + "/g'"
-		os.system(c)
+	# for cmd in commands:
+	# 	c = pre + "'s/" + cmd + "/g'"
+	# 	# print c
+	# 	os.system(c)
 
-	# for root, dirs, files in os.walk('.'):
-	# 	for file in files:
-	# 		if not file.endswith('.md'):
-	# 			continue
-	# 		path = os.path.join(root, file)
-	# 		print(path)
+	for root, dirs, files in os.walk('.'):
+		for file in files:
+			if not file.endswith('.md'):
+				continue
+			path = os.path.join(root, file)
+			print(path)
 
-	# 		with open(path, 'rw') as file:
-	# 			content = file.readlines()
-	# 			for i, line in enumerate(content):
+			with open(path, 'rw') as file:
+				content = file.readlines()
+
 
 
 
@@ -63,5 +65,9 @@ def run():
 	except mdb.Error, e:
 		print(e.args)
 
+def delete():
+	os.system("find . -iname '*.md' -delete")
+
+delete()
 run()
-convert_to_md()
+# convert_to_md()
