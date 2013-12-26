@@ -1,4 +1,4 @@
-# Sosial bidragsliste 
+# Sosial bidragsliste
 
 #= Kakeliste
 

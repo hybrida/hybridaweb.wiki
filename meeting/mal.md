@@ -1,4 +1,4 @@
-# Arbeidskveld XX. måned XXXX 
+# Arbeidskveld XX. måned XXXX
 
 #Hvor?
 
@@ -26,17 +26,17 @@ Møte når alle som kan komme er på plass.
 * Elin
 * Erling
 
-#== Ikke tilstede 
+#== Ikke tilstede
 
 * .
 
-#== Forsinket 
+#== Forsinket
 
 * .
 
 Alle som ikke møter opp, og heller ikke har flyttet seg til ikke tilstede før møtet starter må ha kake med på neste møte.
 
-#== Romtildeling 
+#== Romtildeling
 
 Du har fått tildelt:
 Rom: R60

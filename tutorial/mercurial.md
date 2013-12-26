@@ -2,9 +2,9 @@ Mercurial er et versjons-håndterings-verktøy som webkom bruker får å holde s
 Dette systemet gjør det enkelt for mange folk å arbeide med det samme prosjektet uten at det oppstår konflikter
 
 
-# Installasjon 
+# Installasjon
 
-#= TortoiseHg [ Windows | Linux ] 
+#= TortoiseHg [ Windows | Linux ]
 
 [[ http://tortoisehg.bitbucket.org/ | Last ned herfra ]]
 
@@ -23,7 +23,7 @@ Bruk samme epost som dere har registrert på proj.hybrida.no. Hvis du er ny høs
 
 * Trykk på OK
 
-#= SourceTree [ Mac ] 
+#= SourceTree [ Mac ]
 
 [[ http://www.sourcetreeapp.com/ | Last ned herfra]]
 
@@ -65,7 +65,7 @@ men det er enklest å følge med samtidig som man bruker et gui.
 * [[http://hginit.com/|God oppstart-tutorial]]
 * [[http://hgbook.red-bean.com/read/| Svært grundig gjennomgang]]
 
-# Kort oppsumering 
+# Kort oppsumering
 
 * **Repo:** kildebrønn, repository
 * **Clone:** Hente et repo fra en destinasjon til din maskin

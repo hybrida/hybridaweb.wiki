@@ -16,6 +16,19 @@ def work(rows):
 		with open(name, 'w') as file:
 			file.write(content)
 
+def convert_to_md():
+	pre = "find . -iname '*.md' | xargs sed -i "
+	commands = [
+		' *=* *$/', # end of
+		'^=/#',
+		'^==/##',
+		'^===/###',
+		'^====/####',
+	]
+	for cmd in commands:
+		c = pre + "'s/" + cmd + "/g'"
+		os.system(c)
+
 def rename(slug):
 	a = slug.split("/")[:-1]
 	if a == ['']:
@@ -39,3 +52,4 @@ def run():
 		print(e.args)
 
 run()
+convert_to_md()

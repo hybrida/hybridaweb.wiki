@@ -1,4 +1,4 @@
-# Installering 
+# Installering
 
 * Last ned WAMP fra [[http://www.wampserver.com/en| denne linken ]].
 * Følg installasjons-instruksene. Pass på at windows-brannmuren tillater apache.
