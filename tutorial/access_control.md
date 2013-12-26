@@ -17,17 +17,17 @@ Om du ikke får meldt deg på en bedpress fordi du går et årstrinn for lavt er
 
 ## API
 ### Boolean hasPostAccess($type, $id)
-  // For å sjekke om du har lov til å se nyhet nr. 17
-  Yii::app()->gatekeeper->hasPostAccess('news', 17);
+    // For å sjekke om du har lov til å se nyhet nr. 17
+    Yii::app()->gatekeeper->hasPostAccess('news', 17);
 
-  // for å sjekke om du har lov til å se artikkel nr. 62
-  Yii::app()->gatekeeper->hasPostAccess('article', 62);
+    // for å sjekke om du har lov til å se artikkel nr. 62
+    Yii::app()->gatekeeper->hasPostAccess('article', 62);
 
 
 ### Boolean hasGroupAccess($groupID)
 
-  //For å sjekke om du har tilgang til webkom (tror jeg)
-  Yii::app()->gatekeeper->hasGroupAccess(55);
+    //For å sjekke om du har tilgang til webkom (tror jeg)
+    Yii::app()->gatekeeper->hasGroupAccess(55);
 
 
 ## Detaljer
@@ -73,14 +73,14 @@ Det er sammensetningene av disse IDene som er interessante. Mellom IDer fra samm
 ('news', 17) har følgende tilgangsIDer: 2014, 2015, 3001, 4055, 4057
 Dette betyr
 
-  (2014 ELLER 2015) AND (3001) AND (4055 ELLER 4057)
+    (2014 ELLER 2015) AND (3001) AND (4055 ELLER 4057)
 
 
 #### super_id
 Sålangt har løsningen to mangler. Den første er at man ikke kan ha OG-relasjoner innad i et intervall. Dette gir sjelden menining.
 Den viktigste er at man ikke kan ha ELLER-relasjoner mellom to intervaller. Det er ikke mulig å spørre om 1.- 2. klassinger ELLER 3. - 5. klassinger geomatikk.
 
-  ((2015 ELLER 2016)) ELLER ((2014 ELLER 2013 ELLER 2012) OG (3001))
+    ((2015 ELLER 2016)) ELLER ((2014 ELLER 2013 ELLER 2012) OG (3001))
 
 Derfor finnes det noe som heter super_id. Dette er rett og slett for å kunne dele opp tilgangsIDer ytterligere. Uttrykket ovenfor kan lagres som
 
