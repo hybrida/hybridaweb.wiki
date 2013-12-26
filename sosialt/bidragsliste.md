@@ -1,7 +1,5 @@
-= Sosial bidragsliste =
-
-== Kakeliste
-
+# Sosial bidragsliste
+## Kakeliste
 
 
   42: Herman
@@ -11,9 +9,9 @@
   46: Ivar
   47: Sigurd
   48: Sindre
-  
+
   Wohoo, nyttår!
-  
+
    4: Andrea Marie
    5: Marius E
    6: Oda
@@ -25,8 +23,7 @@
 
 
 
-== Tidligere
-
+## Tidligere
 //Her skriver du opp deg selv eller andre når du, den eller de har gjort sosialt noe for webkom. Formålet er at vi over tid bidrar omtrent like mye, og at Marius Røed blir glad :)//
 
 Bidrag gitt fra sommeren 2012 og utover teller. Dette er omtrent så langt tilbake jeg tror vi husker hva folk har gjort, og de som da har bidratt mye (Marius Røed har bakt kake!) får litt kudos for det de har gjort. Før opp hva som har blitt gjort, og hva som skal gjøres framover.

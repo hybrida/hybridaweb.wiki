@@ -1,18 +1,14 @@
-= Arbeidskveld XX. måned XXXX =
-
-=Hvor?
-
+# Arbeidskveld XX. måned XXXX
+#Hvor?
 Middag i XXX.
 Arbeidskveld i XX.
 
-= Når?
-
+# Når?
 Middag XX.XX.
 Arbeidskveld fra ca. XX.XX-XX.
 Møte når alle som kan komme er på plass.
 
-= Tilstede
-
+# Tilstede
 * Sigurd
 * Kristian
 * Fredrik
@@ -26,19 +22,16 @@ Møte når alle som kan komme er på plass.
 * Elin
 * Erling
 
-=== Ikke tilstede ===
-
+### Ikke tilstede
 * .
 
-=== Forsinket ===
-
+### Forsinket
 * .
 
 Alle som ikke møter opp, og heller ikke har flyttet seg til ikke tilstede før møtet starter må ha kake med på neste møte.
 
-=== Romtildeling ===
-
-Du har fått tildelt: 
+### Romtildeling
+Du har fått tildelt:
 Rom: R60
    Dato: tirsdag (week(s): 41-45)
    Tid: 17:15-21:00
