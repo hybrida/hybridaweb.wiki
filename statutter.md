@@ -5,7 +5,10 @@
 == Oppmøte på Webkommøter
 
 # Oppmøte føres av oppmøteregistreringssjef Oda
-# Ved ugyldig fravær skal personen ta med kake eller tilsvarende som er alle til glede på neste webkommøte
+# En person som har ugyldig fravær til et møte skal ta med kake eller tilsvarende som er alle til glede på neste webkommøte
+# En person har ugyldig fravær flere enn fire ganger på ett semester risikerer begrensning av tilgang til sosiale hendelser
+
+Webkom innser at medlemmene ikke har ubegrensa med tid. Dersom det er problematisk å få tiden til å strekke til, bes personen det gjelder om å møte opp til vanlig tid og ta en tidlig kveld.
 
 === Gyldig fravær
 
@@ -14,7 +17,7 @@
 
 # Sykdom
 # Bedpres
-# Annet, ekstremt viktig arbeid for linjeforeningen Hybrida
+# Annet, viktig arbeid for linjeforeningen Hybrida. Deltagelse på turer arrangert av Hybrida går under dette.
 # Dødsfall i familien
 
 === Ugyldig fravær

@@ -1,6 +1,6 @@
 = Installering =
 
-* Last ned WAMP fra [http://www.wampserver.com/en/index.php denne linken ]. 
+* Last ned WAMP fra [[http://www.wampserver.com/en| denne linken ]]. 
 * Følg installasjons-instruksene. Pass på at windows-brannmuren tillater apache. 
 * Skru av skype, da skype kan føre til at WAMP ikke fungerer. Skype kan trolig startes etter at wamp har startet. 
 * Start opp WAMP
@@ -12,7 +12,7 @@
 == PHP
 
 * Venstreklikk på WAMP-notifikasjonen i nedre høyre hørne. 
-* Velg PHP &gt;&nbsp; php.ini
+* Velg PHP --> php.ini
 
 === short_open_tag
 
@@ -27,7 +27,7 @@ Med andre ord:
 
 let deg frem til en linje som ligner på
 
-**;extension=php_openssl.so** (Tror dette er feil, men den starter med extension og inneholder openssl.
+**;extension=php_openssl.dll**
 
 * Fjern semicolon foran linjen.
 
@@ -37,7 +37,7 @@ let deg frem til en linje som ligner på
 
 * Venstreklikk på WAMP-notifikasjon-ikonet 
 * Velg Apache -> http.conf 
-* Søk deg frem til mod_rewrite. 
-* Fjern #-tag foran linjen. 
+* Søk deg frem til mod_rewrite. (#LoadModule rewrite_module modules/mod_rewrite.so) 
+* Fjern #-tag foran linjen. (LoadModule rewrite_module modules/mod_rewrite.so) 
 
 Restart WAMP ved å klikke på WAMP-notifikasjones-ikonet og velg restart

@@ -10,6 +10,7 @@ def work(rows):
 		slug, content = row['slug'], row['content']
 		name = rename(slug)
 		dirname = os.path.dirname(name)
+
 		if not os.path.isdir(dirname) and dirname != "":
 			os.system("mkdir -p " + dirname)
 		with open(name, 'w') as file:
@@ -28,7 +29,7 @@ def run():
 		con = mdb.connect('localhost', 'root', 'manuel')
 		cur = con.cursor(mdb.cursors.DictCursor)
 
-		sql = "SELECT * FROM phabricator_phriction.phriction_content order by dateModified desc"
+		sql = "SELECT * FROM phabricator_phriction.phriction_content order by dateModified asc"
 		cur.execute(sql)
 
 		rows = cur.fetchall()

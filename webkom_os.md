@@ -2,6 +2,12 @@ Det tar mye tid å sette opp hele systemet på egen pc. Derfor har jeg laget en 
 
 = Installasjon
 
+Last ned VirtualBox fra [[http://www.oracle.com/technetwork/server-storage/virtualbox/downloads/index.html]]
+
+Installer VirtualBox.
+
+
+Spør Sigurd
 
 
 = Konfigurasjon
@@ -27,3 +33,4 @@ På andre linje står det noe om fornavn, etternavn og brukernavn. Erstatt dette
 
   username = Ola Nordmann <nordmann@stud.ntnu.no>
 
+Lagre og lukk

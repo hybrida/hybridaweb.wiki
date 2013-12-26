@@ -1,7 +1,7 @@
 = Hvorfor dette er viktig =
 
 Det har blitt stadig vanligere å bruker et IDE for å formatere koden.
-Hvis man bruker et IDE til og formatere og folk bruker forskjellig konvensjoner (innstillingene for formatering er forskjellig) vil man ende opp med å endre deler av koden som ikke gjelder det man holder på med. Når man så committer og pusher i versjonshåndteringssystemet( mercurial i vårt tilfelle) vil det stå at man har endret på linjer som man egentlig ikke har rørt. Dette skaper tull.
+Hvis man bruker et IDE til å formatere og folk bruker forskjellig konvensjoner (innstillingene for formatering er forskjellig) vil man ende opp med å endre deler av koden som ikke gjelder det man holder på med. Når man så committer og pusher i versjonshåndteringssystemet( mercurial i vårt tilfelle) vil det stå at man har endret på linjer som man egentlig ikke har rørt. Dette skaper tull.
 
 Det vil også gi et mer helhetlig bilde av koden om alle følger de samme standardene slik at alle kjenner seg igjen i koden. Koden er i utvikling og det er ikke sikkert det er du som vil gjøre neste endring til kildefilen. Derfor er det viktig at koden er **så lesbar og lett forståelig som mulig**.
 
@@ -60,19 +60,20 @@ F.eks
 
 Det skal være ''en'' blank linje, og bare ''en'', før følgende elementer:
 
-*Ny klasse
-*Ny funksjon
+* Ny klasse
+* Ny funksjon
 
 Hvis det medfører økt lesbarhet kan man også skille variabelgrupper med en blank linje
 
 Eks:
+
   class MyClass {
   
   	public $var1;
   	public $var2;
   	private $var3;
   
-  	public function __construct__() {
+  	public function __construct() {
   		$this->doThis();
   		$this->doThat();
   		$this->doThen();
@@ -92,26 +93,25 @@ Eks:
   	}
   
   }
-  
-= Brackets =
 
+= Brackets
 
 Bracets skal alltid være på slutten av linjen: 
 
 **Korrekt**
-```
-if (true) {
-	// some code
-}
-```
+
+  if (true) {
+  	// some code
+  }
 
 **Feil**
-```
-if (true)
-{
-	//some code
-}
-```
+
+  counterexample
+  if (true)
+  {
+  	//some code
+  }
+
 
 =Avslutting av php-tags =
 

@@ -1,4 +1,3 @@
-
 = Info =
 
 Selv om pålogging til databasen begrenses til "localhost" i MySQL vil pålogging fra phpMyAdmin fremdeles godkjennes, dette fordi påloggingen vil skje på maskinen fra phpMyAdmin til MySQL. Dette er ikke alltid ønskelig oppførsel, og kan endres slik:

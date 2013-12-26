@@ -1,6 +1,1 @@
-= Attributter vi trenger
-
-http://www.feide.no/attributelist
-
-* uid: NTNU-brukernavn
-* eduPersonPrincipalName: uid@realm der realm er ntnu.no og uid er NTNU-brukernavn
+Feide var et system som NTNU mente vi måtte benytte istedet for [[innsidaSSO]]. De gikk tilbake på sin beslutning, så innsidaSSO vil fortsette på ubestemt tid

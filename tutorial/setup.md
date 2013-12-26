@@ -21,8 +21,8 @@ For å sikre autorisering mellom serveren der koden ligger og din pc bruker vi k
 * Du er nå ferdig med å lage nøkkel og trenger da ikke lenger puttygen-programmet lenger.
 * Last deretter ned pageant fra [[ http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html | samme adresse]].
 * pageant er et program som lar andre programmer hente nøklene.
-* start pageant. Den starter ''stille'' så du må gå ned i notifikasjonshjørnet og klikke på ikonet.
-* Velg add new key og velg deretter den private nøkkelen
+* start pageant. Den starter ''stille'' så du må gå ned i notifikasjonshjørnet og klikke på ikonet. 
+* Velg "Add Key" og velg deretter den private nøkkelen
 * Gå inn på [[ http://pastebin.com ]], sleng inn din offentlige nøkkel, publiser og send linken til ''sighol@gmail.com''
 * Når Vevssjef har lagt den offentlige nøkkelen inn i systemet er du klar for å gå til neste steg.
 
@@ -32,9 +32,9 @@ For å sikre autorisering mellom serveren der koden ligger og din pc bruker vi k
 Det antaes at du installerte wamp i C:\wamp
 
 * Slett alt innhold i C:\wamp\www
-* Start opp tortoiseHG.
-* Velg Fil->Clone Repository
-* Skriv inn: '''SOURCE: ''' ''ssh://hg@appletini.ivt.ntn.no/yii'' og '''DESTINATION:''' ''C:\wamp\www''
+* Start opp SourceTree.
+* Velg Clone / New
+* Skriv inn: **Source Path / URL:** git@hybrida.no:dev.git og **Destination Path:** C:\wamp\www
 * Trykk clone
 
 
@@ -48,9 +48,12 @@ F.eks
 
 = Sette opp databasen
 
-* Gå inn på [[http://localhost/phpmyadmin http://localhost/phpmyadmin ]] ELLER klikk på WAMP-notifkasjonsikonet og velg localhost og deretter phpmyadmin 
-* Trykk på ''importer'' (evt. mer &gt; importer) 
-* Velg filen ''db.sql'' som ligger i ''db'' i www-mappen og trykk kjør. 
-* Etter dette må du importere filen ''grant.sql'' fra samme mappe. 
+* Gå inn på [[http://localhost/phpmyadmin]] ELLER klikk på WAMP-notifkasjonsikonet og velg localhost og deretter phpmyadmin
+  * Dersom du bruker Windows 8 og får "403: Access denied", prøv [[http://127.0.0.1/phpmyadmin]]
+* Logg inn med brukernavn: root og blankt passord
+* Trykk på ''importer'' (evt. mer > importer) 
+* Velg filen ''structure.sql'' som ligger i ''db'' i www-mappen og trykk kjør. 
+* Deretter må du importere filen "data.sql" fra samme mappe.
+* Etter dette må du tilslutt importere filen ''grant.sql'' fra samme mappe. 
 
 Databasen skal nå være satt opp. Hvis det senere skulle komme noen databaseendringer, gå inn på [[ http://localhost/dev/update]] for å oppdatere.

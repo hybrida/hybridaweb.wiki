@@ -76,5 +76,15 @@ Nå har vi laget en ny fil. Nå må vi få apache til å lese av denne filen und
 
 Nå skal det bare være å restarte apache, så skal alt være oppe og går.
 
-  sudo /etc/init.d restart apache2
+  sudo service apache2 restart
 
+
+== Feilkilder
+
+Hvis du fortsatt ser
+
+> It works!
+> This is the default web page for this server.
+> The web server software is running but no content has been added, yet.
+
+sjekk om nettleseren ikke er litt for aktiv med caching. Chrome/Chromium: ctrl+r for å reloade //alt//.

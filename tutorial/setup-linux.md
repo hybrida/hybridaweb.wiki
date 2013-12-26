@@ -34,26 +34,38 @@ Om du roter til passordet til mysql, er det enkleste å fjerne hele driten. Men 
 
   gedit ~/.ssh/id_rsa.pub
   ctrl+a
+  ctrl+c
   ...
 
-- Send Sigurd en link til nevnte pastebin
+- Send Sigurd eller Teodor en link til nevnte pastebin
 
 == Klon repo
 
 - Gå til der du vil ha filene
 
-  cd
+  cd ~
   mkdir vcs
   cd vcs
 
 - Klon repo. Om du får spørsmål om brukernavn og passord, er det problemer med nøklene. Om du vil at mappa med prosjektet
 
-  sudo apt-get install mercurial
-  hg clone ssh://hg@hybrida.no/dev
+  sudo apt-get install git
+  git@hybrida.no:dev.git
 
 - La prosjektet kjøre
 
   cd dev
   chmod 777 assets/ protected/runtime
 
-= Link apache og prosjektet
+= Sette opp url og rot
+Se [[apache]]
+
+= Last mods
+URL-er fungerer ikke ut av boksen. Til dette trenger apache å laste modifikasjonen **rewrite**. For å aktivere denne må man linke til den fra mods-enabled:
+
+  cd /etc/apache2/mods-enabled
+  sudo ln -sv ../mods-available/rewrite.load
+
+Restart apache, så skal alt være i orden!
+
+  sudo service apache2 restart
