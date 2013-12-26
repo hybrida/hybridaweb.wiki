@@ -1,11 +1,7 @@
 import MySQLdb as mdb
-from pprint import pprint
-import collections
 import os, os.path
 
 def work(rows):
-	all = {}
-
 	for row in rows:
 		slug, content = row['slug'], row['content']
 		name = rename(slug)
@@ -24,10 +20,26 @@ def convert_to_md():
 		'^==/##',
 		'^===/###',
 		'^====/####',
+		' \[\[(.*)\|(.*)\]\]/\[\[\2\|\1\]\]'
 	]
 	for cmd in commands:
 		c = pre + "'s/" + cmd + "/g'"
 		os.system(c)
+
+	# for root, dirs, files in os.walk('.'):
+	# 	for file in files:
+	# 		if not file.endswith('.md'):
+	# 			continue
+	# 		path = os.path.join(root, file)
+	# 		print(path)
+
+	# 		with open(path, 'rw') as file:
+	# 			content = file.readlines()
+	# 			for i, line in enumerate(content):
+
+
+
+
 
 def rename(slug):
 	a = slug.split("/")[:-1]
