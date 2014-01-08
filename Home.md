@@ -1,26 +1,26 @@
 Ny i webkom?  [[ Trykk her! | new  ]]
 
-# Konvensjoner
+## Konvensjoner
 *  [[ Kode | code_conventions  ]]
 *  [[ CSS | css_conventions  ]]
 *  [[ Navngivning | naming_conventions ]]
 *  [[ Database | database_conventions  ]]
 
-# Serverdrift
+## Serverdrift
 *  [[ Begrense tilgang til phpMyAdmin fra en eller flere IP-er | phpmyadmin_restrict_access  ]]
 
-## Dokumentasjon
+### Dokumentasjon
 *  [[ Samleside for alt som omhandler mail | mail  ]]
 
-# Oppsett
-## Windows
+## Oppsett
+### Windows
 *  [[ Sett opp prosjektet | tutorial/setup  ]]
 *  [[ Sette opp lokal windows-server | tutorial/wamp ]]
 
-## Linux*  [[ Oppsett på Linux | tutorial/setup-linux ]]
+### Linux*  [[ Oppsett på Linux | tutorial/setup-linux ]]
 *  [[ Apache på Linux | apache  ]]
 
-# Tutorials
+## Tutorials
 *  [[ HJELP! Siden funker ikke! | tutorial/help  ]]
 *  [[ Lær Mercurial | tutorial/mercurial ]]
 *  [[ Arbeidsflyt, hvordan drive utvikling | tutorial/workflow  ]]
@@ -31,7 +31,7 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ jQueryAir | http://jqueryair.com  ]]
 *  [[ Tips om du ønsker å bli dyktig | go_pro ]]
 
-# Møter
+## Møter
  [[ Alle møtereferater | meeting ]]
 
 *  [[ Møtet 01.11.2011  | meeting/2011.11.01  ]]
@@ -42,5 +42,5 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ møteplan første møte høst 2012 | meetingplan/initial_meeting_autmn_2012  ]]
 *  [[ 16. okt 2012 | meeting/2012_10_16/  ]]
 
-# Sosalt
+## Sosalt
 *  [[ Hvem har lagd kaker og spredt glede? Sjekk og oppdater her! | sosialt/bidragsliste  ]]
