@@ -1,4 +1,5 @@
-# Ny i webkom?  [[ Trykk her! | new  ]]
+Ny i webkom?  [[ Trykk her! | new  ]]
+
 # Konvensjoner
 *  [[ Kode | code_conventions  ]]
 *  [[ CSS | css_conventions  ]]
