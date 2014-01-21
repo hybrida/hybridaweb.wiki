@@ -1,13 +1,22 @@
 Wohoo, nyttår!
 
-4. Andrea
-5. Marius E
-6. Oda
-7. Kristian
-8. Teodor
-9. Sigurd
-10. Thormod
-11. Bjørnar
+***
+
+Uke 4: Andrea
+
+Uke 5: Marius E
+
+Uke 6: Oda
+
+Uke 7: Kristian
+
+Uke 8: Teodor
+
+Uke 9: Sigurd
+
+Uke 10: Thormod
+
+Uke 11: Bjørnar
 
 ### **Tidligere**
 
