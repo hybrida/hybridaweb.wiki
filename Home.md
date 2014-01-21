@@ -4,7 +4,7 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ Kode | Kodekonvensjoner]]
 *  [[ CSS | css-conventions  ]]
 *  [[ Navngivning | naming_conventions ]]
-*  [[ Database | database_conventions  ]]
+*  [[ Database | Database-conventions  ]]
 
 ## Serverdrift
 *  [[ Begrense tilgang til phpMyAdmin fra en eller flere IP-er | phpmyadmin_restrict_access  ]]
