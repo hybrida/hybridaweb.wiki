@@ -1,11 +1,11 @@
 Wohoo, nyttår!
 
- 4: Andrea Marie
- 5: Marius E
- 6: Oda
- 7: Kristian
- 8: Teodor
- 9: Sigurd
+4: Andrea
+5: Marius E
+6: Oda
+7: Kristian
+8: Teodor
+9: Sigurd
 10: Thormod
 11: Bjørnar
 
