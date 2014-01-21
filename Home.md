@@ -17,7 +17,8 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ Sett opp prosjektet | tutorial/setup  ]]
 *  [[ Sette opp lokal windows-server | tutorial/wamp ]]
 
-### Linux*  [[ Oppsett på Linux | tutorial/setup-linux ]]
+### Linux
+*  [[ Oppsett på Linux | tutorial/setup-linux ]]
 *  [[ Apache på Linux | apache  ]]
 
 ## Tutorials
