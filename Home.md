@@ -32,15 +32,15 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ Tips om du ønsker å bli dyktig | go_pro ]]
 
 ## Møter
- [[ Alle møtereferater | pages]]
+ [[ Alle møtereferater | _pages]]
 
-*  [[ Møtet 01.11.2011  | 2011.11.01  ]]
-*  [[ Møteplan første møte 2012 | 2011.12.12  ]]
-*  [[ Mandag 23. januar 2011 | 2011.01.23  ]]
-*  [[ Mandag 17. april 2012 | 2011.04.17  ]]
-*  [[ Om IKT-ringen integrasjon | 2012.05.07  ]]
+*  [[ Møtet 01.11.2011  | 2011_11_01  ]]
+*  [[ Møteplan første møte 2012 | 2011_12_12  ]]
+*  [[ Mandag 23. januar 2011 | 2011_01_23  ]]
+*  [[ Mandag 17. april 2012 | 2011_04_17  ]]
+*  [[ Om IKT-ringen integrasjon | 2012_05_07  ]]
 *  [[ møteplan første møte høst 2012 | initial_meeting_autmn_2012  ]]
-*  [[ 16. okt 2012 | 2012_10_16/  ]]
+*  [[ 16. okt 2012 | 2012_10_16  ]]
 
 ## Sosalt
 *  [[ Hvem har lagd kaker og spredt glede? Sjekk og oppdater her! | Sosial-bidragsliste  ]]
