@@ -1,7 +1,7 @@
 Ny i webkom?  [[ Trykk her! | new  ]]
 
 ## Konvensjoner
-*  [[ Kode | code_conventions  ]]
+*  [[ Kode | Kodekonvensjoner]]
 *  [[ CSS | css_conventions  ]]
 *  [[ Navngivning | naming_conventions ]]
 *  [[ Database | database_conventions  ]]
