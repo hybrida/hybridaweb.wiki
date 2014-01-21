@@ -1,4 +1,3 @@
-
 # Generelt
 Det skal brukes samme konvensjoner som i Yii-rammeverket og i java.
 
