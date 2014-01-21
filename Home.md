@@ -44,4 +44,4 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ 16. okt 2012 | meeting/2012_10_16/  ]]
 
 ## Sosalt
-*  [[ Hvem har lagd kaker og spredt glede? Sjekk og oppdater her! | sosialt/bidragsliste  ]]
+*  [[ Hvem har lagd kaker og spredt glede? Sjekk og oppdater her! | Sosial-bidragsliste  ]]
