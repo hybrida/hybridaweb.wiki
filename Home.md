@@ -7,7 +7,7 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ Database | Database-conventions  ]]
 
 ## Serverdrift
-*  [[ Begrense tilgang til phpMyAdmin fra en eller flere IP-er | phpmyadmin_restrict_access  ]]
+*  [[ Begrense tilgang til phpMyAdmin fra en eller flere IP-er | PhpMyAdmin-Restrict-Access ]]
 
 ### Dokumentasjon
 *  [[ Samleside for alt som omhandler mail | mail  ]]
