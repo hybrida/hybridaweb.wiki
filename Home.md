@@ -14,21 +14,21 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 
 ## Oppsett
 ### Windows
-*  [[ Sett opp prosjektet | tutorial/setup  ]]
-*  [[ Sette opp lokal windows-server | tutorial/wamp ]]
+*  [[ Sett opp prosjektet | setup  ]]
+*  [[ Sette opp lokal windows-server | wamp ]]
 
 ### Linux
 *  [[ Oppsett på Linux | setup-linux ]]
 *  [[ Apache på Linux | apache  ]]
 
 ## Tutorials
-*  [[ HJELP! Siden funker ikke! | tutorial/help  ]]
-*  [[ Lær Mercurial | tutorial/mercurial ]]
-*  [[ Arbeidsflyt, hvordan drive utvikling | tutorial/workflow  ]]
-*  [[ Yii rammeverket | tutorial/yii ]]
-*  [[ Yii innlogging og henting av brukerinfo | tutorial/yii-login ]]
-*  [[ Tilgangskontroll | tutorial/access_control  ]]
-*  [[ Endre databasen | tutorial/database_change  ]]
+*  [[ HJELP! Siden funker ikke! | help  ]]
+*  [[ Lær Mercurial | mercurial ]]
+*  [[ Arbeidsflyt, hvordan drive utvikling | workflow  ]]
+*  [[ Yii rammeverket | yii ]]
+*  [[ Yii innlogging og henting av brukerinfo | yii-login ]]
+*  [[ Tilgangskontroll | access_control  ]]
+*  [[ Endre databasen | database_change  ]]
 *  [[ jQueryAir | http://jqueryair.com  ]]
 *  [[ Tips om du ønsker å bli dyktig | go_pro ]]
 
