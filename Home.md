@@ -30,6 +30,7 @@ Ny i webkom?  [[ Trykk her! | new  ]]
 *  [[ Endre databasen | database_change  ]]
 *  [[ jQueryAir | http://jqueryair.com  ]]
 *  [[ Tips om du ønsker å bli dyktig | go_pro ]]
+*  [[ composer ]]
 
 ## Møter
 
