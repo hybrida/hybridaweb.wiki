@@ -46,11 +46,7 @@ Hvis denne kommandoen sier at det er mange modifiserte filer kan det hende at de
 
 For å oppdatere, skriv:
 
-    git pull origin master
+    prod-update
 
-Man kan også bare skrive
-
-    git pull
-
-Det som da skjer er at vi henter ned alt fra github og oppdaterer.
+Dette scriptet ligger i /home/git/bin/. Det dette skriptet gjør er å puller fra master-branchen her på github, og så oppdatere css-en.
 
