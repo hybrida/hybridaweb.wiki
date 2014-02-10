@@ -48,5 +48,5 @@ For å oppdatere, skriv:
 
     prod-update
 
-Dette scriptet ligger i /home/git/bin/. Det dette skriptet gjør er å puller fra master-branchen her på github, og så oppdatere css-en.
+Dette scriptet ligger i **/home/git/bin/**. Det dette skriptet gjør er å puller fra master-branchen her på github, og så oppdatere css-en.
 
