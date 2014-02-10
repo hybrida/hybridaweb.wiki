@@ -18,6 +18,12 @@ Nå er du logget inn som git-brukeren. For å logge ut av denne, kan du skrive
 
 eller trykke en CTRL-d
 
+# Oppdatere databasen
+
+Dette er noe man må tenke på. Det kan hende at noen har endret på databasen sin lokalt. Hvis du da oppdaterer server-filene, altså de filene som ligger i **/var/www/hybrida-prod**, så kan det hende du får en konflikt ved at databasen ikke er //synket// med server-filene.
+
+Hvis du vet at dette kommer til å skje, må du være forberedt på å også endre databasen slik at blir //synket// igjen.
+
 # Oppdatere serveren
 
 Nå må du gå til den mappen der nettsiden ligger. Per 10. feb 2014 ligger denne i **/var/www/hybrida-prod**. For å gå til denne mappen skriver du inn
@@ -46,4 +52,5 @@ Man kan også bare skrive
 
     git pull
 
-Det som da skjer er at vi henter ned alt fra github og oppdaterer
+Det som da skjer er at vi henter ned alt fra github og oppdaterer.
+
