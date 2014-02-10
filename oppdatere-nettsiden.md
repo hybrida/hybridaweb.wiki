@@ -22,4 +22,28 @@ eller trykke en CTRL-d
 
 Nå må du gå til den mappen der nettsiden ligger. Per 10. feb 2014 ligger denne i **/var/www/hybrida-prod**. For å gå til denne mappen skriver du inn
 
-    cd
+    cd /var/www/hybrida-prod
+
+Nå er du inne i mappen. For å dobbeltsjekke kan du skrive inn
+
+    pwd
+
+Denne kommandoen burde returne den mappen du er i.
+
+## Sjekk at alt er som det skal
+
+Skriv inn
+
+    git status
+
+Hvis denne kommandoen sier at det er mange modifiserte filer kan det hende at dette må taes hånd om først.
+
+For å oppdatere, skriv:
+
+    git pull origin master
+
+Man kan også bare skrive
+
+    git pull
+
+Det som da skjer er at vi henter ned alt fra github og oppdaterer
