@@ -8,15 +8,15 @@ Uke 14: Marius E
 
 Uke 15: Oda
 
-Uke 16: Kristian
+Uke 16: eksamen
 
-Uke 17: Øystein
+Uke 17: eksamen + ferie
 
-Uke 18: Teodor
+Uke 18: eksamen + ferie + chill
 
-Uke 19: Thormod
+Uke 19: eksamen + ferie + chill + kake
 
-Uke 20: Bjørnar
+Uke 20: eksamen
 
 ### **Tidligere**
 
