@@ -19,9 +19,8 @@ chown
 Kode laget av Sigurd Holsen som ligger i /home/sighol/bin på appletini-serveren:
 
 * **get-curlpaste**  for å hente tekstfil som er publisert på codepad.org
-* **beta-update**  for å oppdater /var/www/beta. Denne popper hele mq-queuen før den oppdaterer
-* **hg-refresh**   for å oppdatere alle public-keys som ligger i /home/sighol/keys
-* **update-server-db**  for å oppdatere dev-databasen basert på endringer i webroot.db  Skrevet i ruby
+* **prod-update**  for å oppdatere siden, gjør ting som å komprimere css.
+* **update-server-db**  for å oppdatere dev-databasen basert på endringer i databasefilene. Kjøres etter hver push til serveren på serveren.
 
 ## Konfigurasjon
 * apache
