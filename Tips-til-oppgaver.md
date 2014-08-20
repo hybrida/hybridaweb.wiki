@@ -7,7 +7,7 @@ Nytt
 
 Forbedring
 ----------
-
+* Forsidebildet-redigering: Det er en redigeringsknapp på forsiden, men forsidebildet bruker en slider. Det systemet som er der nå støtter ikke at det er flere forsidebilder som er *aktive* samtidig.
 * Kommentarsystemet er ganske enkelt. Her kunne mye blitt gjort 
 * Likes på kommentarer: man kan ikke se hvem som liker 
 * Notifications: Dette burde sikkert skrives helt om. For å ta høyde for med kompliserte greier 
