@@ -1,5 +1,7 @@
 Ny i webkom?  [[ Trykk her! | new  ]]
 
+[[ Tips til oppgaver ]]
+
 ## Konvensjoner
 *  [[ Kode | Kodekonvensjoner]]
 *  [[ CSS | css-conventions  ]]
