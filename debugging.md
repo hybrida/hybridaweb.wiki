@@ -102,7 +102,7 @@ Husk at du må minimisere css hver gang en css-endring er gjort. Hadde man vært
 Sette opp Login
 ---------------
 
-*Jeg endte opp med å endre på koden på nettsiden. Det var enklere og kanskje noe mer robust. Jeg tror fremgangsmåten nedenfor også ville fungert, men det er litt mer stress.*
+**Jeg endte opp med å endre på koden på nettsiden. Det var enklere og kanskje noe mer robust. Jeg tror fremgangsmåten nedenfor også ville fungert, men det er litt mer stress.**
 
 Det første jeg gjør er at jeg tester hva som skjer når jeg logger inn på hybrida.no. Etter login ser jeg at jeg blir redirectet til login.hybrida.no. Denne siden er bestemt av innsidalogin. hybrida.no videresender til innsidaloing.riktig.url/?target=hybridaweb. Det vi har funnet ut av nå er at target=hybridaweb videresender til login.hybrida.no. Oppgaven blir nå å sette opp slik at login.hybrida.no godtar login fra innsida.
 
